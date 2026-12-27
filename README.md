@@ -1,6 +1,6 @@
 # Customer Churn Prediction — Traditional Machine Learning
 
-A beginner-friendly end-to-end classification project using the IBM Telco Customer Churn dataset, Scikit-learn, Random Forest, and Streamlit.
+A classification project using the IBM Telco Customer Churn dataset, Scikit-learn, Random Forest, and Streamlit.
 
 ## 1. Project structure
 
@@ -23,15 +23,11 @@ customer-churn-ml/
 
 ## 2. Dataset
 
-Use the IBM Telco Customer Churn dataset (often distributed as `WA_Fn-UseC_-Telco-Customer-Churn.csv`).
+Used the IBM Telco Customer Churn dataset.
 
-Download the CSV from a reputable dataset source such as IBM's sample data repository or Kaggle. Put the CSV inside the `data` folder and rename it:
+Downloaded the xlsx from Kaggle. Kept the CSV inside the `data` folder and renamed it:
 
-`telco_churn.csv`
-
-The code expects the standard Telco Churn columns, including `customerID`, `tenure`, `MonthlyCharges`, `TotalCharges`, and `Churn`.
-
-Do not upload customer-identifiable or private company data to a public repository.
+`telco_churn.xlsx`
 
 ## 3. Setup on Windows
 
@@ -120,16 +116,7 @@ The script reports:
 - Confusion matrix: counts of correct and incorrect predictions.
 
 ### Important limitations
-- This is an educational demonstration, not a production retention system.
 - A churn probability is not a certainty or a causal explanation.
 - Model quality depends on the dataset, data quality, and evaluation method.
 - Before real deployment, check calibration, subgroup performance, drift, privacy, security, and business costs of false positives and false negatives.
 - Choose a decision threshold based on business needs rather than assuming 0.5 is always optimal.
-
-## 7. Suggested next improvements
-
-1. Compare Logistic Regression, Decision Tree, and Random Forest on the same split.
-2. Tune hyperparameters using cross-validation.
-3. Use permutation importance or SHAP for more careful explanations.
-4. Add automated tests for input validation and prediction behaviour.
-5. Deploy the app only after reviewing privacy, security, and monitoring requirements.
